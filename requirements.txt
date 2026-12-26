@@ -1,0 +1,3 @@
+# everything for local development (API + training + tests + UI)
+-r requirements-dev.txt
+streamlit

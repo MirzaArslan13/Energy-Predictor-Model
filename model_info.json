@@ -1,0 +1,64 @@
+{
+  "best_model": "Linear Regression",
+  "trained_at": "2026-12-26T13:58:49+00:00",
+  "features": [
+    "month",
+    "day_of_week",
+    "previous_day_units",
+    "average_last_7_days_units",
+    "sub_metering_1_kwh",
+    "sub_metering_2_kwh",
+    "sub_metering_3_kwh",
+    "other_kwh"
+  ],
+  "metrics": {
+    "Baseline (tomorrow = today)": {
+      "MAE": 5.062099633699633,
+      "R2": 0.244743336598501
+    },
+    "Linear Regression": {
+      "MAE": 4.313407984128565,
+      "R2": 0.4661905251177073
+    },
+    "Decision Tree": {
+      "MAE": 4.40969730253219,
+      "R2": 0.4437973325265857
+    }
+  },
+  "feature_stats": {
+    "month": {
+      "mean": 6.448604992657856,
+      "std": 3.426664507497126
+    },
+    "day_of_week": {
+      "mean": 2.9911894273127753,
+      "std": 1.9977750800536298
+    },
+    "previous_day_units": {
+      "mean": 26.21996556534508,
+      "std": 10.038967253483477
+    },
+    "average_last_7_days_units": {
+      "mean": 26.274097944199706,
+      "std": 7.737017633771168
+    },
+    "sub_metering_1_kwh": {
+      "mean": 1.618830396475771,
+      "std": 1.6070419903420985
+    },
+    "sub_metering_2_kwh": {
+      "mean": 1.882854625550661,
+      "std": 2.1114999511032626
+    },
+    "sub_metering_3_kwh": {
+      "mean": 9.27933113069016,
+      "std": 3.6834116891884356
+    },
+    "other_kwh": {
+      "mean": 13.439172099853156,
+      "std": 6.131424233800975
+    }
+  },
+  "train_days": 1089,
+  "test_days": 273
+}

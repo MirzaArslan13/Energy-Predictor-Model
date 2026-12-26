@@ -1,0 +1,11 @@
+raw/
+mlruns/
+mlartifacts/
+mlflow.db
+logs/
+tests/
+ui/
+.git/
+.github/
+__pycache__/
+*.png
